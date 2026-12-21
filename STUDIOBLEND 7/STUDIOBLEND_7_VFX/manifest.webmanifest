@@ -1,0 +1,17 @@
+{
+  "name": "StudioBlend \u2014 UI/UX Design, Video Editing & Graphic Design | Jolarpettai, TN",
+  "short_name": "StudioBlend",
+  "description": "Jolarpettai-based (Tirupattur District) studio serving overall Tamil Nadu with UI/UX design, Reels & video editing, graphic design, brand identity kits, and AI SEO (GEO/AEO).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030718",
+  "theme_color": "#030718",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "assets/studioblend_logo.jpg",
+      "sizes": "500x500",
+      "type": "image/jpeg"
+    }
+  ]
+}
